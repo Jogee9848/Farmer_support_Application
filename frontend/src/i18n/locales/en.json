@@ -1,0 +1,35 @@
+{
+  "appName": "Farmer Support",
+  "tagline": "Empowering Every Farmer with Technology",
+  "nav": { "home": "Home", "dashboard": "Dashboard", "login": "Login", "register": "Register" },
+  "register": {
+    "title": "Farmer Registration", "fullName": "Full Name", "phone": "Phone Number",
+    "aadhaar": "Aadhaar Number", "password": "Password", "village": "Village",
+    "district": "District", "state": "State", "pincode": "Pincode",
+    "language": "Preferred Language", "useMyLocation": "Use My Current Location",
+    "submit": "Register", "success": "Registration successful!",
+    "haveAccount": "Already have an account? Login"
+  },
+  "dashboard": {
+    "welcome": "Welcome", "weather": "Weather Forecast", "cropCalculator": "Crop Yield Calculator",
+    "marketplace": "Marketplace & Govt Sale", "payments": "Payments", "analytics": "Analytics",
+    "forum": "Community Forum", "gps": "GPS & Navigation"
+  },
+  "weather": { "title": "7-Day Weather Forecast", "loading": "Fetching forecast...", "rainChance": "Rain Chance" },
+  "crop": {
+    "title": "Crop Yield Calculator", "acreage": "Land Acreage (acres)", "soilType": "Soil Type",
+    "season": "Season", "calculate": "Calculate Yield", "estimatedYield": "Estimated Yield",
+    "estimatedBags": "Estimated Bags (75kg)"
+  },
+  "marketplace": {
+    "title": "Sell Your Produce", "sellToGovt": "Sell Directly to Government (MSP)",
+    "sellOpenMarket": "List on Open Marketplace", "quantity": "Quantity (kg)",
+    "expectedPrice": "Expected Price per kg (₹)", "mspNote": "Get the guaranteed Minimum Support Price with no middleman.",
+    "confirmSale": "Confirm Sale to Government", "saleSuccess": "sold to the government successfully!"
+  },
+  "gps": { "title": "Your Location", "navigate": "Navigate to Nearest Procurement Center", "detecting": "Detecting location..." },
+  "payment": { "title": "UPI Payment", "amount": "Amount", "generateQr": "Generate QR Code", "history": "Transaction History" },
+  "forum": { "title": "Community Forum", "newPost": "New Post", "reply": "Reply", "postTitle": "Title", "postContent": "What's on your mind?" },
+  "analytics": { "title": "Yield & Income Analytics" },
+  "common": { "submit": "Submit", "cancel": "Cancel", "loading": "Loading...", "back": "Back" }
+}

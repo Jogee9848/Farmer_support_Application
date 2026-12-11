@@ -1,0 +1,78 @@
+:root {
+  --primary-green: #2e7d32;
+  --primary-green-dark: #1b5e20;
+  --accent-yellow: #f9a825;
+  --bg-light: #f4f7f2;
+  --text-dark: #1c1c1c;
+  --card-radius: 14px;
+  --shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', Roboto, sans-serif; background: var(--bg-light); color: var(--text-dark); }
+
+.hero-bg {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.97);
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow);
+  padding: 28px 22px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.hero-title { text-align: center; color: var(--primary-green-dark); font-size: 1.6rem; margin-bottom: 4px; }
+.hero-tagline { text-align: center; color: #555; margin-bottom: 20px; font-size: 0.9rem; }
+
+.app-container { max-width: 1100px; margin: 0 auto; padding: 12px; }
+.top-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--primary-green); color: white; padding: 10px 16px;
+  position: sticky; top: 0; z-index: 50;
+}
+.top-nav .brand { font-weight: 700; font-size: 1.1rem; }
+.lang-switcher select { padding: 6px 8px; border-radius: 8px; border: none; }
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card { background: white; border-radius: var(--card-radius); box-shadow: var(--shadow); padding: 18px; }
+.card h3 { margin-top: 0; color: var(--primary-green-dark); }
+
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; margin-bottom: 6px; font-size: 0.88rem; font-weight: 600; }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid #ccc; font-size: 1rem;
+}
+.btn-primary {
+  background: var(--primary-green); color: white; border: none; padding: 12px 18px;
+  border-radius: 10px; font-size: 1rem; width: 100%; cursor: pointer; font-weight: 600;
+}
+.btn-primary:hover { background: var(--primary-green-dark); }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+.btn-secondary {
+  background: var(--accent-yellow); color: #4a3200; border: none; padding: 12px 18px;
+  border-radius: 10px; font-size: 1rem; width: 100%; cursor: pointer; font-weight: 600; margin-top: 8px;
+}
+
+.badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+.badge-success { background: #e6f4ea; color: var(--primary-green-dark); }
+.badge-warning { background: #fff3cd; color: #7a5c00; }
+
+@media (max-width: 480px) {
+  .hero-card { padding: 20px 16px; }
+  .top-nav .brand { font-size: 1rem; }
+  .grid-cards { grid-template-columns: 1fr; }
+}
